@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>BSNL Palakkad BA — 700MHz Call Tracker</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #0D2B42;
+    }
+    .frame-wrap {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: #0D2B42;
+    }
+    /* Shifts the iframe upward to crop out Google Apps Script's top warning bar (~44px).
+       If you still see a thin strip or top edge is slightly clipped, tweak --banner-h below. */
+    :root {
+      --banner-h: 44px;
+    }
+    iframe {
+      position: absolute;
+      left: 0;
+      top: calc(-1 * var(--banner-h));
+      width: 100%;
+      height: calc(100% + var(--banner-h));
+      border: 0;
+      display: block;
+      background-color: #F2EFE9;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame-wrap">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbwqp7HI8BgFuOWXy7K9onpO3k6hr9Z2NZY8UTXKcUyO2AAOBeGi1Qh5RhwgOP68U4CB"
+      title="BSNL Palakkad BA — 700MHz Call Tracker"
+      allow="clipboard-read; clipboard-write"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+</body>
+</html>
